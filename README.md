@@ -408,6 +408,12 @@ See the [Storybook](https://ankit-shukla.github.io/mui-image-gallery-viewer/) fo
 
 Contributions are welcome! Please feel free to submit a Pull Request.
 
+## Support
+
+`mui-image-gallery-viewer` is free and open source. If it saves you some work, you can buy me a coffee to help me keep fixing bugs and adding features.
+
+[![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/4nkit5hukla)
+
 ## License
 
 MIT © 2024 Ankit Shukla
